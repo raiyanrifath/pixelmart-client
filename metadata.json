@@ -1,0 +1,6 @@
+{
+  "name": "PixelMart",
+  "description": "Multi-vendor digital product marketplace for curated design systems, UI kits, templates, icons, and developer starter assets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
